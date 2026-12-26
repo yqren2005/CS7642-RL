@@ -13,3 +13,4 @@
 !P3/**
 .ipynb_checkpoints/
 *.log
+!README.md 
