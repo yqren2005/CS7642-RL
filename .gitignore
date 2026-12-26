@@ -1,0 +1,15 @@
+*
+!.gitignore
+!*/
+7642Summer2020yren97/
+!HW1/**
+!HW2/**
+!HW3/**
+!HW4/**
+!HW5/**
+!HW6/**
+!P1/**
+!P2/**
+!P3/**
+.ipynb_checkpoints/
+*.log
